@@ -19,6 +19,6 @@ I used Generative AI tools as a learning aid during these projects: to explain c
 - Project 5 Chapter 8: Dimensionality Reduction<br>
 - Project 6 Chapter 10: Artificial Neural Networks<br>
 - Project 7 Chapter 16: Natural Language Processing<br>
-<br>
+
 ## Link to the Project Notebooks:<br>
 [Link to Project on Google](https://drive.google.com/drive/folders/19LAm7uv-ZSDVIf_APp1jb-r4pib3LRY7?usp=sharing)<br>
